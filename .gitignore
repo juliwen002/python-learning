@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 环境变量与密钥（不要提交）
+.env
+*.key
+
+# 编辑器 / 系统文件
+.idea/
+.DS_Store
+Thumbs.db
+
+# 数据文件与日志（公司数据一律不要提交）
+data/
+*.xlsx
+*.csv
+*.log
